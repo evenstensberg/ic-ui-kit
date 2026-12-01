@@ -2,8 +2,8 @@
   {
     "url": "http://localhost:3001/#/toggle-button?theme=light",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/toggle-button-light/localhost--2026_11_30_10_45_21.report.html",
-    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/toggle-button-light/localhost--2026_11_30_10_45_21.report.json",
+    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/toggle-button-light/localhost--2026_12_01_18_13_31.report.html",
+    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/toggle-button-light/localhost--2026_12_01_18_13_31.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
