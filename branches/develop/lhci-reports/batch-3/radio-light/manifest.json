@@ -2,8 +2,8 @@
   {
     "url": "http://localhost:3001/#/radio?theme=light",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-light/localhost--2027_01_01_09_00_34.report.html",
-    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-light/localhost--2027_01_01_09_00_34.report.json",
+    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-light/localhost--2027_01_02_08_40_21.report.html",
+    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-light/localhost--2027_01_02_08_40_21.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
